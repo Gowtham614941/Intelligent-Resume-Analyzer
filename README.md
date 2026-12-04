@@ -1,4 +1,4 @@
-Intelligent Resume Analyzer
+# Intelligent Resume Analyzer
 An intermediate-level Python project that simulates an Applicant Tracking System (ATS).  
 The system analyzes resumes, matches candidates against job requirements, ranks them, and generates hiring recommendations.
 
